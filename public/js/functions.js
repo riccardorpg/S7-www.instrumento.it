@@ -73,8 +73,8 @@ if( typeof jQuery !== 'undefined' ) {
 		scrollOffset: 60,
 		scrollExternalLinks: true,
 		smoothScroll: false,
-		jsFolder: 'js/',
-		cssFolder: 'css/',
+		jsFolder: ( document.currentScript ? document.currentScript.src.replace(/[^\/]*$/, '') : '/js/' ),
+		cssFolder: ( document.currentScript ? document.currentScript.src.replace(/js\/[^\/]*$/, 'css/') : '/css/' ),
 	};
 
 	if( typeof cnvsOptions !== 'undefined' ) {

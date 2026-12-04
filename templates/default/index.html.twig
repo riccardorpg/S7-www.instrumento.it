@@ -7,6 +7,8 @@
    Canvas usa `transparent-header-responsive`. Senza la seconda classe l'hero non
    scorreva sotto l'header su tablet e telefono. #}
 {% block header_class %}transparent-header transparent-header-responsive dark{% endblock %}
+{# Quando l'header diventa sticky (sfondo bianco) Canvas toglie `dark`: logo e menu tornano scuri. #}
+{% block header_attributes %} data-sticky-class="not-dark"{% endblock %}
 
 {% block page_stylesheets %}
     <link rel="stylesheet" href="{{ asset('css/hr.css') }}">

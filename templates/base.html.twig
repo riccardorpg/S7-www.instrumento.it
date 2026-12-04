@@ -38,8 +38,8 @@
         {% block meta %}{% endblock %}
         {% block recaptcha %}{% endblock %}
 
-        <link rel="icon" type="image/svg+xml" href="{{ asset(PATH_GRAPHICS ~ 'logos/favicon.svg') }}">
-        <link rel="alternate icon" type="image/png" href="{{ asset(PATH_GRAPHICS ~ 'logos/favicon512.png') }}">
+        <link rel="icon" type="image/png" href="{{ asset(PATH_GRAPHICS ~ 'logos/logo1/favicon.png') }}">
+        <link rel="apple-touch-icon" href="{{ asset(PATH_GRAPHICS ~ 'logos/logo1/favicon.png') }}">
 
         {% block iubenda %}{{ include('components/js/iubenda_head.html.twig') }}{% endblock %}
     </head>
@@ -51,15 +51,16 @@
             <div id="wrapper" class="clearfix">
 
                 {% block header %}
-                    <header id="header" class="{% block header_class %}full-header sticky-header{% endblock %}" data-sticky-shrink="false">
+                    <header id="header" class="{% block header_class %}full-header sticky-header{% endblock %}" data-sticky-shrink="false"{% block header_attributes %}{% endblock %}>
                         <div id="header-wrap">
                             <div class="container">
                                 <div class="header-row">
 
                                     <div id="logo">
                                         <a href="{% block home_path %}{{ path('homepage') }}{% endblock %}">
-                                            {# Marchio scuro: su hero/header .dark viene reso bianco dal filtro in custom.css. #}
-                                            <img src="{{ asset(PATH_GRAPHICS ~ 'logos/wordmark-scuro.svg') }}" alt="Instrumento" style="max-height:44px;">
+                                            {# Marchio scuro di default; con header .dark il modulo Logo di Canvas mostra .logo-dark (bianco). #}
+                                            <img class="logo-default" src="{{ asset(PATH_GRAPHICS ~ 'logos/logo1/black.png') }}" alt="Instrumento" style="max-height:44px;">
+                                            <img class="logo-dark" src="{{ asset(PATH_GRAPHICS ~ 'logos/logo1/white.png') }}" alt="Instrumento" style="max-height:44px;">
                                         </a>
                                     </div>
 

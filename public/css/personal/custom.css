@@ -576,8 +576,6 @@ ul.navbar-nav li.nav-item a.nav-link:hover { background-color: rgba(0, 0, 0, 0.1
     --cnvs-secondary-font:"PT Serif", serif;
 }
 #header.transparent-header:not(.sticky-header) { background:transparent; }
-/* Logo bianco quando l'header è scuro/trasparente (es. hero della homepage). */
-#header.dark #logo img { filter:brightness(0) invert(1); }
 /* Immagine di testata (1.2.1): sostituire il gradiente con una foto mettendo il file
    in public/images/graphics/hero.jpg e aggiungendo url('...') come primo layer. */
 .eb-hero { position:relative; min-height:88vh; display:flex; align-items:center;

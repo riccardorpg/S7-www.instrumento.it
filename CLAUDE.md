@@ -38,8 +38,10 @@ di Instrumento e le eccezioni motivate.
 ## Valori del progetto
 
 - Prefisso tabelle: **`eb_`** (storico: il progetto nasce da ebasm).
-- Globale Twig `PATH_GRAPHICS` = `images/graphics/` (parametro `path_graphics`). Loghi in `images/graphics/logos/`
-  (`wordmark-scuro.svg` per l'header pubblico, `wordmark-bianco.svg` per l'area riservata).
+- Globale Twig `PATH_GRAPHICS` = `images/graphics/` (parametro `path_graphics`). Loghi in `images/graphics/logos/`:
+  tre proposte in `logo1/`, `logo2/`, `logo3/` (`black.png`, `white.png`, `favicon.png`). In uso **`logo1`**:
+  `black.png` nell'header pubblico (`white.png` sull'header scuro), `white.png` nell'area riservata, `favicon.png`
+  come favicon (da cui è generato anche `public/favicon.ico`).
 - Aree e prefissi di rotta: `admin_` (`/amministratore`), `agency_` (`/agenzia`), `notary_` (`/notaio`),
   `script_` (`/script`, http basic `ROLE_SCRIPT`, password in `SCRIPT_PASSWORD`).
 - File caricati fuori dalla webroot: `var/uploads/logos/{companyId}/` e `var/uploads/practices/{companyId}/{practiceId}/`,
